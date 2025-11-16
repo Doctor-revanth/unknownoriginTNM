@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Head &amp; Neck Unknown Primary — TNM Staging (AJCC 2018)</title>
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  /* Common style patterns */
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --status-bg-opacity: 0.15;
+  --status-border-opacity: 0.25;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15), inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+    --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.1), inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    --color-select-caret: rgba(var(--color-gray-200-rgb), 0.8);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2') format('woff2');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: var(--line-height-normal);
+  font-size: var(--font-size-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+.header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-24) var(--space-32);
+  box-shadow: var(--shadow-sm);
+}
+
+.header h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-8);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.header .subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  max-width: 900px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  min-height: calc(100vh - 140px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 320px;
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  padding: var(--space-24);
+  overflow-y: auto;
+  height: calc(100vh - 140px);
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h2 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.node-level {
+  margin-bottom: var(--space-12);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-base);
+  overflow: hidden;
+  background-color: var(--color-background);
+}
+
+.node-level-header {
+  padding: var(--space-12);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-secondary);
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.node-level-header:hover {
+  background-color: var(--color-secondary-hover);
+}
+
+.node-level-title {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.node-level-icon {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.node-level.expanded .node-level-icon {
+  transform: rotate(180deg);
+}
+
+.node-level-content {
+  padding: var(--space-12);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  display: none;
+}
+
+.node-level.expanded .node-level-content {
+  display: block;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: var(--space-32);
+  overflow-y: auto;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: var(--space-8);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-24);
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: var(--space-12) var(--space-20);
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all var(--duration-fast) var(--ease-standard);
+  font-family: var(--font-family-base);
+}
+
+.tab:hover {
+  color: var(--color-text);
+  background-color: var(--color-secondary);
+}
+
+.tab.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+.tab:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: 2px;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Category Card */
+.category-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+  box-shadow: var(--shadow-sm);
+}
+
+.category-card h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.category-item {
+  margin-bottom: var(--space-16);
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--color-card-border-inner);
+}
+
+.category-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.category-code {
+  display: inline-block;
+  font-weight: var(--font-weight-bold);
+  font-family: var(--font-family-mono);
+  color: var(--color-primary);
+  background-color: var(--color-bg-1);
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-8);
+}
+
+.category-definition {
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+}
+
+/* Table */
+.stage-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.stage-table th,
+.stage-table td {
+  padding: var(--space-12) var(--space-16);
+  text-align: left;
+  border-bottom: 1px solid var(--color-card-border-inner);
+}
+
+.stage-table th {
+  background-color: var(--color-secondary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stage-table tr:last-child td {
+  border-bottom: none;
+}
+
+.stage-table tr:hover {
+  background-color: var(--color-bg-1);
+}
+
+.stage-table td {
+  font-size: var(--font-size-sm);
+}
+
+.stage-badge {
+  display: inline-block;
+  padding: var(--space-4) var(--space-10);
+  background-color: var(--color-bg-5);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-xs);
+}
+
+/* Info Box */
+.info-box {
+  background-color: var(--color-bg-2);
+  border-left: 4px solid var(--color-warning);
+  padding: var(--space-16);
+  border-radius: var(--radius-base);
+  margin-bottom: var(--space-16);
+}
+
+.info-box h4 {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+}
+
+.info-box p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Reference Section */
+.reference-section {
+  margin-top: var(--space-32);
+  padding-top: var(--space-24);
+  border-top: 1px solid var(--color-border);
+}
+
+.reference-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-16);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.reference-toggle:hover {
+  background-color: var(--color-secondary);
+}
+
+.reference-toggle h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+}
+
+.reference-content {
+  margin-top: var(--space-16);
+  display: none;
+}
+
+.reference-content.expanded {
+  display: block;
+}
+
+.reference-item {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-base);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+}
+
+.reference-item h4 {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-12);
+  color: var(--color-text);
+}
+
+.reference-item p,
+.reference-item ul {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.reference-item ul {
+  list-style-position: inside;
+  padding-left: var(--space-12);
+}
+
+.reference-item li {
+  margin-bottom: var(--space-6);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-24) var(--space-32);
+  text-align: center;
+}
+
+.footer p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+}
+
+.footer p:last-child {
+  margin-bottom: 0;
+}
+
+.footer a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Section Header */
+.section-header {
+  margin-bottom: var(--space-24);
+}
+
+.section-header h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+}
+
+.section-header p {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .main-content {
+    padding: var(--space-24) var(--space-16);
+  }
+
+  .header {
+    padding: var(--space-20) var(--space-16);
+  }
+
+  .header h1 {
+    font-size: var(--font-size-2xl);
+  }
+}
+
+/* Subsection styling */
+.subsection {
+  margin-top: var(--space-32);
+  padding-top: var(--space-20);
+  border-top: 1px solid var(--color-border);
+}
+
+.subsection h3 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Head &amp; Neck Unknown Primary — TNM Staging (AJCC 2018)</h1>
+        <p class="subtitle">Staging system for cancers presenting as cervical lymph node metastases with no identifiable primary tumor site. This classification applies to cervical lymph nodes of unknown primary in the head and neck region.</p>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Cervical Node Anatomy</h2>
+            <div id="node-levels"></div>
+        </aside>
+
+        <main class="main-content">
+            <div class="tabs" role="tablist">
+                <button class="tab active" role="tab" data-tab="t-categories" aria-selected="true">T Categories</button>
+                <button class="tab" role="tab" data-tab="n-categories" aria-selected="false">N Categories</button>
+                <button class="tab" role="tab" data-tab="m-categories" aria-selected="false">M Categories</button>
+                <button class="tab" role="tab" data-tab="stage-grouping" aria-selected="false">Stage Grouping</button>
+                <button class="tab" role="tab" data-tab="prognostic" aria-selected="false">Prognostic Staging</button>
+            </div>
+
+            <!-- T Categories Tab -->
+            <div class="tab-content active" id="t-categories" role="tabpanel">
+                <div class="section-header">
+                    <h2>T Categories — Primary Tumor</h2>
+                    <p>Classification of the primary tumor in unknown primary cases</p>
+                </div>
+                <div id="t-categories-content"></div>
+                <div class="info-box">
+                    <h4>Note on Unknown Primary</h4>
+                    <p>In cases of cervical lymph node metastases with unknown primary, T0 is the most common classification. Despite thorough clinical and radiological examination, no primary tumor is identified. These patients require comprehensive workup including <strong>panendoscopy and imaging</strong>.</p>
+                </div>
+            </div>
+
+            <!-- N Categories Tab -->
+            <div class="tab-content" id="n-categories" role="tabpanel">
+                <div class="section-header">
+                    <h2>N Categories — Regional Lymph Nodes</h2>
+                    <p>Classification of regional lymph node involvement</p>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Clinical N (cN) — Based on Clinical/Radiological Assessment</h3>
+                    <div id="n-clinical-content"></div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Pathological N (pN) — Based on Surgical Pathology</h3>
+                    <div id="n-pathological-content"></div>
+                </div>
+
+                <div class="info-box">
+                    <h4>Extranodal Extension (ENE)</h4>
+                    <p id="ene-definition"></p>
+                </div>
+            </div>
+
+            <!-- M Categories Tab -->
+            <div class="tab-content" id="m-categories" role="tabpanel">
+                <div class="section-header">
+                    <h2>M Categories — Distant Metastasis</h2>
+                    <p>Classification of distant metastatic disease</p>
+                </div>
+                <div id="m-categories-content"></div>
+            </div>
+
+            <!-- Stage Grouping Tab -->
+            <div class="tab-content" id="stage-grouping" role="tabpanel">
+                <div class="section-header">
+                    <h2>Anatomic Stage Grouping</h2>
+                    <p>TNM combinations and corresponding anatomic stage groups</p>
+                </div>
+                <div class="category-card">
+                    <table class="stage-table">
+                        <thead>
+                            <tr>
+                                <th>Stage</th>
+                                <th>T</th>
+                                <th>N</th>
+                                <th>M</th>
+                                <th>Clinical Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody id="stage-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Prognostic Staging Tab -->
+            <div class="tab-content" id="prognostic" role="tabpanel">
+                <div class="section-header">
+                    <h2>Prognostic Staging Considerations</h2>
+                    <p>Additional factors affecting prognosis in unknown primary head and neck cancer</p>
+                </div>
+                <div class="info-box">
+                    <h4>Important Note</h4>
+                    <p id="prognostic-note"></p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Key Prognostic Factors</h3>
+                    <div class="category-item">
+                        <div class="category-code">EBV-Related</div>
+                        <div class="category-definition">For EBV-related adenocarcinoma of unknown primary, prognostic staging considers:
+                            <ul style="margin-top: 8px; padding-left: 20px;">
+                                <li>Age at diagnosis</li>
+                                <li>Immunosuppression status</li>
+                                <li>Extent of nodal disease</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-code">HPV-Related</div>
+                        <div class="category-definition">For HPV-related oropharyngeal carcinoma of unknown primary:
+                            <ul style="margin-top: 8px; padding-left: 20px;">
+                                <li>HPV/p16 status (improves prognosis)</li>
+                                <li>Smoking history (pack-years)</li>
+                                <li>Nodal burden and laterality</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-code">General Factors</div>
+                        <div class="category-definition">Other prognostic considerations:
+                            <ul style="margin-top: 8px; padding-left: 20px;">
+                                <li>Performance status</li>
+                                <li>Comorbidity index</li>
+                                <li>Treatment response</li>
+                                <li>Time to identification of primary (if found)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reference Section -->
+            <div class="reference-section">
+                <div class="reference-toggle" onclick="toggleReference()">
+                    <h3>Reference Material &amp; Clinical Notes</h3>
+                    <span class="node-level-icon" id="reference-icon">▼</span>
+                </div>
+                <div class="reference-content" id="reference-content">
+                    <div class="reference-item">
+                        <h4>Clinical vs. Pathological Assessment</h4>
+                        <p><strong>Clinical Assessment (cTNM):</strong> Based on physical examination, imaging studies (CT, MRI, PET-CT), and endoscopic examination. Clinical ENE is determined by invasion of skin, muscle, bone, or cartilage.</p>
+                        <p style="margin-top: 12px;"><strong>Pathological Assessment (pTNM):</strong> Based on surgical resection specimens and histopathological examination. Provides more accurate assessment including microscopic ENE detection.</p>
+                    </div>
+
+                    <div class="reference-item">
+                        <h4>Registry Data Collection Variables</h4>
+                        <p>The following variables should be collected for cancer registry purposes:</p>
+                        <ul id="registry-variables"></ul>
+                    </div>
+
+                    <div class="reference-item">
+                        <h4>Workup for Unknown Primary</h4>
+                        <p>Recommended evaluation includes:</p>
+                        <ul>
+                            <li>Comprehensive head and neck examination</li>
+                            <li>Nasopharyngoscopy and laryngoscopy</li>
+                            <li>Cross-sectional imaging (CT and/or MRI with contrast)</li>
+                            <li>PET-CT for occult primary detection</li>
+                            <li>Fine needle aspiration or core biopsy of lymph node</li>
+                            <li>Panendoscopy with directed biopsies (nasopharynx, base of tongue, tonsils)</li>
+                            <li>HPV/p16 and EBV testing on nodal tissue</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p><strong>Reference:</strong> AJCC Cancer Staging Manual, 8th Edition, effective January 1, 2018</p>
+            <p><strong>FOR FURTHER DETAILS CONTACT:</strong></p>
+    <a href="https://www.linkedin.com/in/dr-revanth-m-khandke-17342b104" target="_blank" class="contact-link">
+      <svg class="linkedin-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+      </svg>
+      Dr Revanth M Khandke
+    </a> 
+    </footer>
+
+    <script>
+        // Data
+        const cervicalNodes = [
+            {level: "IA", name: "Submental (sublevel IA)", description: "Lymph nodes within the triangular boundary of the anterior belly of the digastric muscles and the hyoid bone. At greatest risk for harboring metastases from cancers of the floor of mouth, anterior oral tongue, anterior mandibular alveolar ridge, and lower lip."},
+            {level: "IB", name: "Submandibular (sublevel IB)", description: "Lymph nodes within the boundaries of the anterior and posterior bellies of the digastric muscle, the stylohyoid muscle, and the body of the mandible. At greatest risk from oral cavity, anterior nasal cavity, skin, and soft tissue structures of the midface."},
+            {level: "IIA", name: "Upper Jugular (sublevel IIA)", description: "Lymph nodes around the upper third of the internal jugular vein and adjacent spinal accessory nerve. At greatest risk from oral cavity, nasal cavity, nasopharynx, oropharynx, hypopharynx, larynx, and parotid gland."},
+            {level: "IIB", name: "Upper Jugular (sublevel IIB)", description: "Posterior lymph nodes at upper jugular level, lateral border of sternocleidomastoid. At greatest risk from posterior structures."},
+            {level: "III", name: "Middle Jugular (level III)", description: "Lymph nodes around the middle third of the internal jugular vein. At greatest risk from oral cavity, nasopharynx, oropharynx, hypopharynx, and larynx."},
+            {level: "IV", name: "Lower Jugular (level IV)", description: "Lymph nodes around the lower third of the internal jugular vein. At greatest risk from hypopharynx, thyroid, cervical esophagus, and larynx."},
+            {level: "VA", name: "Posterior Triangle (sublevel VA)", description: "Spinal accessory nodes. At greatest risk from nasopharynx, oropharynx, and posterior scalp/neck."},
+            {level: "VB", name: "Posterior Triangle (sublevel VB)", description: "Transverse cervical and supraclavicular nodes. At greatest risk from posterior scalp and neck structures."},
+            {level: "VI", name: "Anterior Compartment (level VI)", description: "Pretracheal, paratracheal, and Delphian nodes. At greatest risk from thyroid, larynx, and hypopharynx."},
+            {level: "VII", name: "Superior Mediastinal (level VII)", description: "Upper mediastinal lymph nodes. At greatest risk from thyroid and upper esophagus."}
+        ];
+
+        const tCategories = [
+            {code: "TX", definition: "Primary tumor cannot be assessed"},
+            {code: "T0", definition: "No primary tumor identified (common in unknown primary presentation)"},
+            {code: "Tis", definition: "Carcinoma in situ"}
+        ];
+
+        const nCategoriesClinical = [
+            {code: "NX", definition: "Regional lymph nodes cannot be assessed"},
+            {code: "N0", definition: "No regional lymph node metastasis"},
+            {code: "N1", definition: "Metastasis in a single ipsilateral lymph node, 3 cm or smaller in greatest dimension and ENE(−)"},
+            {code: "N2", definition: "Metastasis in single ipsilateral node larger than 3 cm but not larger than 6 cm in greatest dimension and ENE(−); or metastases in multiple ipsilateral nodes, none larger than 6 cm in greatest dimension and ENE(−); or in bilateral or contralateral nodes, none larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2a", definition: "Metastasis in a single ipsilateral node larger than 3 cm but not larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2b", definition: "Metastasis in multiple ipsilateral nodes, none larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2c", definition: "Metastasis in bilateral or contralateral nodes, none larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N3", definition: "Metastasis in a lymph node larger than 6 cm in greatest dimension and ENE(−); or metastasis in any node(s) with clinically overt ENE(+)"},
+            {code: "N3a", definition: "Metastasis in a lymph node larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N3b", definition: "Metastasis in any node(s) with clinically overt ENE(+)"}
+        ];
+
+        const nCategoriesPathological = [
+            {code: "NX", definition: "Regional lymph nodes cannot be assessed"},
+            {code: "N0", definition: "No regional lymph node metastasis"},
+            {code: "N1", definition: "Metastasis in a single ipsilateral lymph node, 3 cm or smaller in greatest dimension and ENE(−)"},
+            {code: "N2", definition: "Metastasis in single ipsilateral or contralateral lymph node, 3 cm or smaller in greatest dimension and ENE(+); or single ipsilateral node larger than 3 cm but not larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2a", definition: "Metastasis in a single ipsilateral or contralateral node 3 cm or less in greatest dimension and ENE(+); or a single ipsilateral node larger than 3 cm but not larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2b", definition: "Metastasis in multiple ipsilateral nodes, none larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N2c", definition: "Metastasis in bilateral or contralateral lymph nodes, none larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N3", definition: "Metastasis in a lymph node larger than 6 cm in greatest dimension and ENE(−); or metastasis in a single ipsilateral node larger than 3 cm in greatest dimension and ENE(+); or multiple ipsilateral, contralateral, or bilateral nodes any size and ENE(+) in any node"},
+            {code: "N3a", definition: "Metastasis in a lymph node larger than 6 cm in greatest dimension and ENE(−)"},
+            {code: "N3b", definition: "Metastasis in a single ipsilateral node larger than 3 cm in greatest dimension and ENE(+); or multiple ipsilateral, contralateral, or bilateral nodes any size and ENE(+) in any node"}
+        ];
+
+        const mCategories = [
+            {code: "M0", definition: "No distant metastasis"},
+            {code: "M1", definition: "Distant metastasis present"}
+        ];
+
+        const stageGroups = [
+            {stage: "Stage 0", T: "Tis", N: "N0", M: "M0", notes: "In situ disease"},
+            {stage: "Stage III", T: "T0", N: "N1", M: "M0", notes: "Single small ipsilateral node, no identifiable primary"},
+            {stage: "Stage IVA", T: "T0", N: "N2", M: "M0", notes: "Multiple nodes or larger ipsilateral node (>3 cm, ≤6 cm), no identifiable primary, no ENE"},
+            {stage: "Stage IVB", T: "T0", N: "N3", M: "M0", notes: "Large node (>6 cm) or clinically overt ENE(+), no identifiable primary"},
+            {stage: "Stage IVC", T: "Any", N: "Any", M: "M1", notes: "Distant metastasis present"}
+        ];
+
+        const eneDefinition = "Extranodal Extension (ENE) is the extension of lymph node metastasis beyond the lymph node capsule into surrounding tissues. Clinical ENE (ENE+) is clinically apparent invasion into skin, soft tissues, bone, cartilage, or skeletal muscles. Pathological ENE is determined histologically. The presence of ENE significantly impacts staging and prognosis.";
+
+        const prognosticNote = "For EBV-related adenocarcinoma of unknown primary and HPV-related oropharyngeal carcinoma of unknown primary, prognostic stage groups differ from anatomic stage groups. The prognostic staging incorporates age, smoking history, and immunosuppression for EBV. Consult the AJCC 8th edition for complete prognostic stage tables for these special categories.";
+
+        const registryVariables = [
+            "Extranodal extension for all anatomic sites",
+            "Size of largest metastatic node",
+            "Number of metastatic lymph nodes",
+            "Laterality of metastatic nodes",
+            "Level of nodal involvement",
+            "ENE clinical and pathological status"
+        ];
+
+        // Render functions
+        function renderNodeLevels() {
+            const container = document.getElementById('node-levels');
+            cervicalNodes.forEach(node => {
+                const nodeDiv = document.createElement('div');
+                nodeDiv.className = 'node-level';
+                nodeDiv.innerHTML = `
+                    <div class="node-level-header">
+                        <span class="node-level-title">Level ${node.level}: ${node.name.split('(')[0].trim()}</span>
+                        <span class="node-level-icon">▼</span>
+                    </div>
+                    <div class="node-level-content">
+                        ${node.description}
+                    </div>
+                `;
+                nodeDiv.querySelector('.node-level-header').addEventListener('click', function() {
+                    nodeDiv.classList.toggle('expanded');
+                });
+                container.appendChild(nodeDiv);
+            });
+        }
+
+        function renderCategories(categories, containerId) {
+            const container = document.getElementById(containerId);
+            const card = document.createElement('div');
+            card.className = 'category-card';
+            
+            categories.forEach(cat => {
+                const item = document.createElement('div');
+                item.className = 'category-item';
+                item.innerHTML = `
+                    <div class="category-code">${cat.code}</div>
+                    <div class="category-definition">${cat.definition}</div>
+                `;
+                card.appendChild(item);
+            });
+            
+            container.appendChild(card);
+        }
+
+        function renderStageTable() {
+            const tbody = document.getElementById('stage-table-body');
+            stageGroups.forEach(stage => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td><span class="stage-badge">${stage.stage}</span></td>
+                    <td>${stage.T}</td>
+                    <td>${stage.N}</td>
+                    <td>${stage.M}</td>
+                    <td>${stage.notes}</td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        function renderRegistryVariables() {
+            const ul = document.getElementById('registry-variables');
+            registryVariables.forEach(variable => {
+                const li = document.createElement('li');
+                li.textContent = variable;
+                ul.appendChild(li);
+            });
+        }
+
+        // Tab switching
+        function initTabs() {
+            const tabs = document.querySelectorAll('.tab');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const targetTab = tab.getAttribute('data-tab');
+
+                    tabs.forEach(t => {
+                        t.classList.remove('active');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    tab.classList.add('active');
+                    tab.setAttribute('aria-selected', 'true');
+
+                    tabContents.forEach(content => {
+                        content.classList.remove('active');
+                    });
+                    document.getElementById(targetTab).classList.add('active');
+                });
+            });
+        }
+
+        // Toggle reference section
+        function toggleReference() {
+            const content = document.getElementById('reference-content');
+            const icon = document.getElementById('reference-icon');
+            content.classList.toggle('expanded');
+            icon.style.transform = content.classList.contains('expanded') ? 'rotate(180deg)' : 'rotate(0)';
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderNodeLevels();
+            renderCategories(tCategories, 't-categories-content');
+            renderCategories(nCategoriesClinical, 'n-clinical-content');
+            renderCategories(nCategoriesPathological, 'n-pathological-content');
+            renderCategories(mCategories, 'm-categories-content');
+            renderStageTable();
+            renderRegistryVariables();
+            
+            document.getElementById('ene-definition').textContent = eneDefinition;
+            document.getElementById('prognostic-note').textContent = prognosticNote;
+            
+            initTabs();
+        });
+    </script>
+</body>
+</html>
